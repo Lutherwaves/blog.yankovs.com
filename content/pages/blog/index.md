@@ -1,14 +1,14 @@
 ---
 title: Blog
-slug: /blog
+slug: /
 numOfPostsPerPage: 8
 enableSearch: true
 topSections:
   - title:
-      text: Featured Post
+      text: Technology adventures
       color: text-dark
       type: TitleBlock
-    subtitle: This is the subtitle
+    subtitle: 'Projects, testing technologies and more'
     posts:
       - content/pages/blog/top-ten-lessons-we-learned.md
     showThumbnail: true
@@ -31,7 +31,7 @@ styles:
   title:
     textAlign: center
 seo:
-  metaTitle: Blog - Demo site
+  metaTitle: Blog - Yankovs
   metaDescription: >-
     This is the blog of the demo site where we post about technology, product,
     and design.

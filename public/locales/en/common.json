@@ -1,0 +1,65 @@
+{
+  "navigation": {
+    "skipToContent": "Skip to main content",
+    "openMenu": "Open Menu",
+    "closeMenu": "Close Menu"
+  },
+  "header": {
+    "home": "Home"
+  },
+  "footer": {
+    "copyright": "© 2024 All rights reserved."
+  },
+  "language": {
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "de": "Deutsch",
+    "it": "Italiano",
+    "pt": "Português",
+    "ja": "日本語",
+    "ko": "한국어",
+    "zh": "中文"
+  },
+  "#": "#",
+  "&": "&",
+  "": {
+    "": ".",
+    "/blocks/FormBlock": "./blocks/FormBlock",
+    "/blocks/FormBlock/CheckboxFormControl": "./blocks/FormBlock/CheckboxFormControl",
+    "/blocks/FormBlock/EmailFormControl": "./blocks/FormBlock/EmailFormControl",
+    "/blocks/FormBlock/SelectFormControl": "./blocks/FormBlock/SelectFormControl",
+    "/blocks/FormBlock/TextFormControl": "./blocks/FormBlock/TextFormControl",
+    "/blocks/FormBlock/TextareaFormControl": "./blocks/FormBlock/TextareaFormControl",
+    "/blocks/ImageBlock": "./blocks/ImageBlock",
+    "/blocks/SearchBlock/AutoCompletePosts": "./blocks/SearchBlock/AutoCompletePosts",
+    "/blocks/VideoBlock": "./blocks/VideoBlock",
+    "/layouts/PageLayout": "./layouts/PageLayout",
+    "/layouts/PostFeedCategoryLayout": "./layouts/PostFeedCategoryLayout",
+    "/layouts/PostFeedLayout": "./layouts/PostFeedLayout",
+    "/layouts/PostLayout": "./layouts/PostLayout",
+    "/sections/CarouselSection": "./sections/CarouselSection",
+    "/sections/DividerSection": "./sections/DividerSection",
+    "/sections/FeaturedItemsSection": "./sections/FeaturedItemsSection",
+    "/sections/FeaturedItemsSection/FeaturedItem": "./sections/FeaturedItemsSection/FeaturedItem",
+    "/sections/FeaturedItemsSection/FeaturedItemToggle": "./sections/FeaturedItemsSection/FeaturedItemToggle",
+    "/sections/FeaturedPeopleSection": "./sections/FeaturedPeopleSection",
+    "/sections/FeaturedPostsSection": "./sections/FeaturedPostsSection",
+    "/sections/GenericSection": "./sections/GenericSection",
+    "/sections/ImageGallerySection": "./sections/ImageGallerySection",
+    "/sections/PostFeedSection": "./sections/PostFeedSection",
+    "/sections/PricingSection": "./sections/PricingSection",
+    "/sections/RecentPostsSection": "./sections/RecentPostsSection"
+  },
+  "/": "/",
+  "?": "?",
+  "AutoCompletePosts": "AutoCompletePosts",
+  "FeaturedItem": "FeaturedItem",
+  "FeaturedItemToggle": "FeaturedItemToggle",
+  "HeroSection": "HeroSection",
+  "MMM D, YYYY": "MMM D, YYYY",
+  "MMMM D, YYYY": "MMMM D, YYYY",
+  "PostFeedSection": "PostFeedSection",
+  "YYYY-MM-DD HH:mm:ss": "YYYY-MM-DD HH:mm:ss",
+  "clip_id=": "clip_id="
+}

@@ -1,5 +1,6 @@
 import * as React from 'react';
 import Markdown from 'markdown-to-jsx';
+import { useTranslation } from 'next-i18next';
 import classNames from 'classnames';
 
 import { mapStylesToClassNames as mapStyles } from '../../../utils/map-styles-to-class-names';
@@ -7,6 +8,7 @@ import { Social, Action, Link } from '../../atoms';
 import ImageBlock from '../../blocks/ImageBlock';
 
 export default function Footer(props) {
+    const { t } = useTranslation('common');
     const {
         colors = 'bg-light-fg-dark',
         logo,
@@ -89,7 +91,7 @@ export default function Footer(props) {
                                 className={classNames('sb-markdown', 'text-sm', 'mb-4', { 'sm:order-first sm:mr-12': legalLinks.length > 0 })}
                                 {...(enableAnnotations && { 'data-sb-field-path': 'copyrightText' })}
                             >
-                                {copyrightText}
+                                {copyrightText || t('footer.copyright')}
                             </Markdown>
                         )}
                     </div>
